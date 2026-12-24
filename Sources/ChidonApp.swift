@@ -97,6 +97,7 @@ struct SetupView: View {
         TextField(label, text: name)
             .multilineTextAlignment(.center)
             .font(.headline)
+            .dynamicTypeSize(...DynamicTypeSize.xLarge)
             .padding(12)
             .background(color.opacity(0.35), in: RoundedRectangle(cornerRadius: 14))
             .overlay(RoundedRectangle(cornerRadius: 14).stroke(color, lineWidth: 3))
